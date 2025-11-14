@@ -1,0 +1,26 @@
+MARIA IZABEL NUNES NOGUEIRA 
+13645688617
+07071994
+RUA BUDAPEST, N° 24B 
+81987898690
+REF: AO LADO DA CRECHE
+PLANO 400 MEGAS PROMOÇAO
+
+
+inc -> software de gerenciamento de serviços de swticth e AP -> https://inccloud.intelbras.com.br/oasis6/static/#/net/network/sitecollection/site
+
+POE power Over Eternet 
+
+no maximo 9 swtuch implados, impilhamento (configuraçao repassada, caso um pare) (forma nova)
+1 -dentro da interface -> devices -> IRF ->basic setings ->interface - desabilitar
+
+cascateamento depende um do outro (forma an tiga)
+
+
+roteador de acesso 5 intelbras -> R3005G - 418,00 em outubro 
+
+
+protocolo spanning tree ->REDE -> STP -> evita que aconteça loops na rede 
+
+link Aggregation -> protocolo que permite agregaar portas fisicas em uma porta virtual, a fim de aumentar a capacidade do 
+trafego. ate 8 links
